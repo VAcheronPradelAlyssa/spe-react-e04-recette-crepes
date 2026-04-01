@@ -1,0 +1,10 @@
+/* dans ce fichier on définira nos variables sass, puis on "incluera" ce
+fichier dans les autres fichiers qui ont besoin des variables */
+
+// avec Sass, nom de fichier qui commence par _ : c'est un fragment, un
+// fichier pas destiné à être utilisé seul (on l'inclura dans d'autres
+// fichiers)
+
+/* on définit les couleurs dans des variables, comme ça si le client
+veut changer les couleurs, on modifie à un seul endroit */
+$mainColor: #f18042;

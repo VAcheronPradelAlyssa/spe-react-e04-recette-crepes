@@ -1,0 +1,25 @@
+// https://sass-lang.com/guide
+
+// ici nos styles globaux pour l'application
+
+@use 'reset';
+@use 'vars';
+
+// @use : importer le contenu d'un autre fichier, pas besoin de préciser
+// le "_" et l'extension, Sass saura se débrouiller
+
+body {
+  font-family: sans-serif;
+}
+
+/* 
+  // or you can import your own font
+  @font-face {
+    font-family: 'Roboto';
+    src: url('../assets/fonts/Roboto-Regular.ttf');
+  }
+
+  body {
+    font-family: 'Roboto', sans-serif;
+  }
+*/
